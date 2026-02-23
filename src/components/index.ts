@@ -1,0 +1,11 @@
+// Barrel export para componentes principales
+export { Header } from "./Header";
+export { HeroSection } from "./HeroSection";
+export { Categories } from "./Categories";
+export { ProductCard } from "./ProductCard";
+export { ProductGrid } from "./ProductGrid";
+export { ProductDetailModal } from "./ProductDetailModal";
+export { CartSidebar } from "./CartSidebar";
+export { FeaturesSection } from "./FeaturesSection";
+export { TestimonialsSection } from "./TestimonialsSection";
+export { Footer } from "./Footer";
